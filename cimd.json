@@ -1,0 +1,1 @@
+{"client_id": "https://raw.githubusercontent.com/rihid/elit-cimd/main/cimd.json", "client_name": "Elit CIMD Test", "redirect_uris": ["http://localhost:8080/cb"], "grant_types": ["authorization_code", "refresh_token"], "response_types": ["code"], "token_endpoint_auth_method": "none", "scope": "openid email"}
